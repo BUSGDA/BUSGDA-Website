@@ -3,30 +3,32 @@
     "name": "Black Bird Interactive",
     "file": "BBILogo.webp",
     "url": "https://www.blackbirdinteractive.com/",
-    "alt": "BBILogo"
+    "alt": "Black Bird Interactive logo"
   },
   {
     "name": "Coldblood",
     "file": "coldbloodlogo.png",
     "url": "https://coldbloodinc.studio/",
-    "alt": "ColdBlood logo"
+    "alt": "Coldblood logo"
   },
   {
     "name": "Power Up Audio",
     "file": "powerup.png",
     "url": "https://powerupaudio.com/",
-    "alt": "Power Up Audio Logo"
+    "alt": "Power Up Audio logo",
+    "bg": "dark"
   },
   {
     "name": "Sunset Visitor",
     "file": "sunsetvisitor.png",
     "url": "https://www.sunsetvisitor.studio/",
-    "alt": "Power Up Audio Logo"
+    "alt": "Sunset Visitor logo",
+    "bg": "dark"
   },
   {
     "name": "James Pede",
     "file": "JamesPede.png",
     "url": "https://www.linkedin.com/in/james-pede-7b1aba83/",
-    "alt": "Power Up Audio Logo"
+    "alt": "James Pede logo"
   }
 ]

@@ -192,7 +192,7 @@ async function renderSponsors() {
   // Rendered in array order - reorder sponsors.json to reorder the grid.
   sponsors.forEach(s => {
     const a = document.createElement('a');
-    a.className = 'sponsor';
+    a.className = 'sponsor' + (s.bg ? ' sponsor-' + s.bg : '');
     if (s.url) {
       a.href = s.url;
       a.target = '_blank';

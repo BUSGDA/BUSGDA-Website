@@ -603,11 +603,14 @@ body.nav-open .nav-toggle span:nth-child(3) {
 }
 
 .sponsor {
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  --sponsor-pad: 1.25rem;
+
+  position: relative;
+  display: block;
   aspect-ratio: 3 / 2;
-  padding: 1.25rem;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
   background: var(--paper);
   border: 1px solid var(--line);
   border-radius: var(--radius);
@@ -621,18 +624,33 @@ body.nav-open .nav-toggle span:nth-child(3) {
 }
 
 .sponsor img {
-  max-width: 100%;
-  max-height: 100%;
+  position: absolute;
+  top: var(--sponsor-pad);
+  left: var(--sponsor-pad);
+  width: calc(100% - (var(--sponsor-pad) * 2));
+  height: calc(100% - (var(--sponsor-pad) * 2));
   object-fit: contain;
 }
 
+.sponsor-dark {
+  background: var(--ink);
+  border-color: var(--ink);
+}
+
+.sponsor-tint {
+  background: var(--mint-light);
+}
+
 .sponsor-placeholder {
+  position: absolute;
+  inset: 0;
   aspect-ratio: auto;
   width: 100%;
   height: 100%;
   border-radius: 0;
   font-size: 0.65rem;
 }
+
 
 /*  Join  */
 
